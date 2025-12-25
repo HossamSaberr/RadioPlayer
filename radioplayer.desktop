@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Radio Player
+GenericName=Internet Radio
+Comment=Lightweight system-tray online radio player
+Exec=RadioPlayer
+Icon=radioplayer
+Terminal=false
+Categories=AudioVideo;Audio;Player;Music;
+Keywords=radio;stream;music;audio;internet;
+StartupNotify=false
+StartupWMClass=RadioPlayer

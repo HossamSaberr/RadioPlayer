@@ -1,0 +1,51 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Qt generated files
+*.autosave
+*.user
+*.pro.user
+*.qmlc
+*.jsc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compiled files
+*.o
+*.so
+*.a
+*.exe
+RadioPlayer
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+_CPack_Packages/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Config files (user-specific)
+*.conf
+settings.ini
